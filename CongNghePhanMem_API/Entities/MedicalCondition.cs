@@ -15,6 +15,7 @@ namespace CongNghePhanMem_API.Entities
         public string ConditionName { get; set; } = null!;
 
         public string? Description { get; set; }
+        //testing 
 
         public virtual ICollection<PatientCondition> PatientConditions { get; set; } = new List<PatientCondition>();
     }
